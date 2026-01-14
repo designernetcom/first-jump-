@@ -712,6 +712,7 @@ Location:
   line-height: var(--ztc-font-size-font-s26);
   font-weight: var(--ztc-weight-medium);
   color: var(--ztc-text-text-4);
+  text-align: justify;
 }
 .heading2 h2 {
   font-family: var(--ztc-family-font1);
@@ -801,7 +802,7 @@ Location:
 }
 @media (max-width: 767px) {
   .heading4 h2 {
-    font-size: var(--ztc-font-size-font-s32);
+    font-size: 25px;
     line-height: var(--ztc-font-size-font-s40);
   }
 }
@@ -958,7 +959,7 @@ Location:
   font-size: var(--ztc-font-size-font-s44);
   line-height: var(--ztc-font-size-font-s52);
   font-weight: var(--ztc-weight-bold);
-  color: var(--ztc-text-text-1);
+  color: white;
   margin-bottom: 16px;
 }
 @media (max-width: 767px) {
@@ -1141,7 +1142,7 @@ Location:
 
 /*============= COMMON CSS AREA ENDS===============*/
 .sp1 {
-  padding: 40px 0 50px;
+  padding: 40px 0 0px;
 }
 @media (max-width: 767px) {
   .sp1 {
@@ -1155,7 +1156,7 @@ Location:
 }
 
 .sp2 {
-  padding: 100px 0 70px;
+  padding: 70px 0 70px;
 }
 @media (max-width: 767px) {
   .sp2 {
@@ -1760,7 +1761,7 @@ Location:
   }
 }
 .about-inner-section-area .heading2.text {
-  margin-bottom: 60px;
+  margin-bottom: 15px;
 }
 @media (max-width: 767px) {
   .about-inner-section-area .heading2.text {
@@ -1797,7 +1798,7 @@ Location:
   line-height: 70px;
   display: inline-block;
   transition: all 0.4s;
-  background: var(--ztc-text-text-2);
+  background: #216C9B;
   transition: all 0.4s;
   border-radius: 50%;
   margin: 0 auto;
@@ -4004,7 +4005,7 @@ ul.pagination li a.active {
   background-position: center;
   background-repeat: no-repeat;
   background-size: cover;
-  padding: 280px 0 80px;
+  padding: 200px 0 0px;
   overflow: hidden;
   position: relative;
 }
@@ -5934,7 +5935,7 @@ ul.pagination li a.active {
   background-repeat: no-repeat;
   background-size: cover;
   background-position: center;
-  padding: 315px 0 32px;
+  padding: 35px 0 32px;
   background: #F2F9FF;
 }
 .footer1-section-area .elements2 {
@@ -6255,7 +6256,7 @@ ul.pagination li a.active {
   transition: all 0.4s;
 }
 .footer2-section-area .footer-header.pbleft {
-  padding-left: 100px;
+  padding-left: 83px;
 }
 @media (max-width: 767px) {
   .footer2-section-area .footer-header.pbleft {
@@ -6951,7 +6952,7 @@ body.homepage1-body, html {
   z-index: 9;
   transition: all 0.4s;
   background: var(--ztc-text-text-1);
-  box-shadow: rgba(0, 0, 0, 0.2) 0px 20px 30px;
+  box-shadow: rgb(0 0 0 / 8%) 0px 20px 30px;
 }
 .homepage1-body .header-area.homepage1 nav#navbar-example2 {
   display: block !important;
@@ -6990,10 +6991,10 @@ body.homepage1-body, html {
   left: 5px;
 }
 .homepage1-body .header-area.homepage1 .header-elements {
-  padding: 16px 0;
+  padding: 12px 0;
 }
 .homepage1-body .header-area.homepage1 .header-elements .site-logo {
-  width: 180px;
+  width: 120px;
 }
 .homepage1-body .header-area.homepage1 .header-elements .main-menu ul li a.nav-link.active {
   color: var(--ztc-text-text-2);
@@ -7149,13 +7150,15 @@ body.homepage1-body, html {
 }
 .homepage1-body .header-area.homepage1 .header-elements .main-menu ul li a {
   font-family: var(--ztc-family-font1) !important;
-  font-size: var(--ztc-font-size-font-s16);
-  font-weight: var(--ztc-weight-medium);
-  color: var(--ztc-text-text-3);
+  font-size: 18px;
+  font-weight: 700 !important;
+  color: #032439;
   display: block;
   transition: all 0.4s;
-  padding: 0 20px;
+  padding: 0 14px;
 }
+
+
 .homepage1-body .header-area.homepage1 .header-elements .main-menu ul li a i.fa-solid.fa-angle-down {
   font-size: var(--ztc-font-size-font-s12) !important;
 }
@@ -7290,8 +7293,8 @@ body.homepage1-body, html {
 }
 
 .header-top-section {
-  background: var(--ztc-bg-bg-2);
-  padding: 16px 0 20px;
+  background: #054267;
+  padding: 10px 0 10px;
   position: relative;
   transition: all 0.4s;
   visibility: visible;
@@ -9773,7 +9776,7 @@ body.homepage1-body, html {
 }
 .pricing-plan-inner-section-area .single-pricing-area {
   border-radius: 8px;
-  border: 1px solid #d1d1d1;
+  border: 3px solid #d1d1d1;
   position: relative;
   z-index: 1;
   padding: 32px 20px;
@@ -9781,7 +9784,7 @@ body.homepage1-body, html {
   margin-bottom: 30px;
 }
 .pricing-plan-inner-section-area .single-pricing-area:hover {
-  border: 1px solid var(--ztc-text-text-2);
+  border: 3px solid var(--ztc-text-text-2);
   transition: all 0.4s;
 }
 .pricing-plan-inner-section-area .single-pricing-area .pricing-box {
@@ -10205,7 +10208,7 @@ body.homepage1-body, html {
 .counter-section-area {
   position: relative;
   z-index: 1;
-  background-image: url(../img/bg/counter-bg1.png);
+  background-image: url(https://zolostays.com/blog/wp-content/uploads/2024/01/pool.jpg);
   background-repeat: no-repeat;
   background-position: center;
   background-size: cover;
@@ -10919,7 +10922,7 @@ body.homepage1-body, html {
 .contact1-section-area {
   position: relative;
   z-index: 1;
-  background: var(--ztc-text-text-3);
+  background: #060246;
 }
 .contact1-section-area .elements9 {
   position: absolute;
@@ -11501,7 +11504,7 @@ body.homepage1-body, html {
   background: var(--ztc-bg-bg-3);
   border-radius: 8px;
   transition: all 0.4s;
-  padding: 48px;
+  padding: 40px;
   margin-bottom: 30px;
   border: 1px solid var(--ztc-bg-bg-3);
 }
