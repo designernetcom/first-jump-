@@ -653,11 +653,12 @@ Location:
 }
 .heading1 h1 {
   font-family: var(--ztc-family-font1);
-  font-size: var(--ztc-font-size-font-s64);
+  /* font-size: var(--ztc-font-size-font-s64); */
+  font-size: 43px;
   line-height: var(--ztc-font-size-font-s70);
   font-weight: var(--ztc-weight-bold);
   color: var(--ztc-text-text-3);
-  margin-bottom: 16px;
+  /* margin-bottom: 16px; */
 }
 @media (max-width: 767px) {
   .heading1 h1 {
@@ -1142,25 +1143,76 @@ Location:
 
 /*============= COMMON CSS AREA ENDS===============*/
 .sp1 {
-  padding: 40px 0 0px;
+  padding: 40px 0 10px;
 }
 @media (max-width: 767px) {
   .sp1 {
-    padding: 50px 0 50px;
+    padding: 0px 0 20px;
+    margin-top: 70px !important;
   }
+
+  .contact-box-section .contact-boxarea {
+    padding: 15px !important;
+  }
+
+  .space50 {
+    height: 0px;
+}
+
+  .image-holder {
+    margin-top: 100px !important;
+}
+}
+/* Tablet */
+@media (max-width: 992px) {
+    .image-holder img {
+        height: 45vh !important;
+    }
+  
+}
+
+@media (max-width: 396px) {
+    .image-text {
+        font-size: 4.2rem !important;
+    }
+    .image-holder {
+    margin-top: 100px !important;
+}
+}
+
+
+/* Mobile */
+@media (max-width: 576px) {
+    .image-holder img {
+        height: 55vh !important;
+    }
+          .image-text {
+  font-size: 5rem !important;
+  font-weight: 900;
+  
+}
+}
 }
 @media only screen and (min-width: 768px) and (max-width: 991px) {
   .sp1 {
-    padding: 50px 0 50px;
+    padding: 10px 0 50px;
   }
+    .image-holder {
+    margin-top: 100px !important;
+}
+.image-text {
+    font-size: 8.3rem !important;
+    font-weight: 900;
+;
+}
 }
 
 .sp2 {
-  padding: 70px 0 70px;
+  padding: 55px 0 0px;
 }
 @media (max-width: 767px) {
   .sp2 {
-    padding: 50px 0 20px;
+    padding: 25px 0 0px;
   }
 }
 @media only screen and (min-width: 768px) and (max-width: 991px) {
@@ -4005,18 +4057,20 @@ ul.pagination li a.active {
   background-position: center;
   background-repeat: no-repeat;
   background-size: cover;
-  padding: 200px 0 0px;
+  padding: 150px 0 0px;
   overflow: hidden;
   position: relative;
 }
 @media (max-width: 767px) {
   .inner-header-section-area {
-    padding: 160px 0 60px;
+    /* padding: 160px 0 60px; */
+    padding: 85px 0 20px;
   }
+  
 }
 @media only screen and (min-width: 768px) and (max-width: 991px) {
   .inner-header-section-area {
-    padding: 160px 0 60px;
+    padding: 90px 0 0px !important;
   }
 }
 .inner-header-section-area .elements2 {
@@ -6135,7 +6189,7 @@ ul.pagination li a.active {
   background-image: url();
   background-repeat: no-repeat;
   background-size: cover;
-  padding: 65px 0 16px;
+  padding: 40px 0 16px;
 }
 .footer2-section-area .elements2 {
   position: absolute;
